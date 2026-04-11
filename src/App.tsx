@@ -54,8 +54,6 @@ type ShippingFeedback =
   | null;
 
 const platformOptions: Platform[] = ["拼多多", "抖音", "淘宝", "京东"];
-const activePlatforms: Platform[] = ["拼多多"];
-const futurePlatforms: Platform[] = ["抖音", "淘宝", "京东"];
 
 const shopPool = [
   "叮当优惠",
